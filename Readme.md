@@ -5,7 +5,7 @@
 作成にあたりオープンソースのProximodoを使って作られています。  
 
 ## ■動作環境
-・Windows10 home 64bit バージョン 20H2  
+・Windows11 home 64bit バージョン 26H2  
 ※v2.0 からは 64bit版でしか動作しません
 
 事前に、vc_redist.x64.exe のインストールが必要になるかもしれません
@@ -31,12 +31,12 @@ https://ws.formzu.net/fgen/S37403840/
  
 ## ■著作権表示
 Copyright (C) 2004 Antony BOUCHER  
-Copyright (C) 2013-2021 amate
+Copyright (C) 2013-2026 amate
  
 画像の一部に「VS2010ImageLibrary」の一部を使用しています。
  
 ## ■ビルドについて
-Visual Studio 2019 が必要です
+Visual Studio 2022 が必要です
 ビルドには boost(1.60~)と zlib(v1.2.8~) と WTL(v91_5321_Final) と ICU(v55.1~) と OpenSSL(v3.0.0~) が必要なのでそれぞれ用意してください。
 
 ◆boost  
@@ -96,6 +96,11 @@ b2.exe install  --prefix=lib64 toolset=msvc-14.2 runtime-link=static address-mod
 ## ■更新履歴
 
 <pre>
+
+v2.5
+・[update] brotli を v1.2.1 へ更新 (脆弱性対応)
+・[update] OpenSSL を v3.5.9 へ更新
+・[change] brotli 組み込みではなく vcpkg から導入するように変更
 
 v2.4
 ・[add] "Content-Encoding: zstd" に対応

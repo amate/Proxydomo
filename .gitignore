@@ -47,3 +47,4 @@ Proxydomo/Test/
 
 openssl-*/
 wolfssl-*/
+vcpkg_installed/

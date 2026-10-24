@@ -7,6 +7,10 @@
 
 CBrotliDecompressor::CBrotliDecompressor() : m_brotliState(nullptr)
 {
+	//uint32_t version = BrotliDecoderVersion();
+	//uint32_t major = version >> 24;
+	//uint32_t minor = (version >> 12) & 0xFFF;
+	//uint32_t patch = version & 0xFFF;
 	m_brotliState = ::BrotliDecoderCreateInstance(nullptr, nullptr, nullptr);
 	assert(m_brotliState);
 }

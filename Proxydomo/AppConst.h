@@ -39,7 +39,7 @@
 #endif
 
 /// アプリケーションのバージョン
-#define APP_VERSION	_T("2.4")
+#define APP_VERSION	_T("2.5")
 
 
 

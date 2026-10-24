@@ -22,9 +22,6 @@
     <Filter Include="Header Files\SSL">
       <UniqueIdentifier>{5372b90b-3702-4d60-bf91-5afb22cc3180}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\brotli">
-      <UniqueIdentifier>{9e5b7cff-e122-4cd1-8309-b1ea29098bfa}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Header Files\UnitTest">
       <UniqueIdentifier>{2fcd1ce1-7070-49e9-9ab4-d7d2bd71f0ad}</UniqueIdentifier>
     </Filter>
@@ -213,77 +210,8 @@
     <ClCompile Include="UnitTest\Test_brotli.cpp">
       <Filter>Header Files\UnitTest</Filter>
     </ClCompile>
-    <ClCompile Include="stdDecompressor.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="ZstdDecompressor.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\common\dictionary.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\dec\bit_reader.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\dec\decode.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\dec\huffman.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\dec\state.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\backward_references.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\backward_references_hq.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\bit_cost.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\block_splitter.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\brotli_bit_stream.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\cluster.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\compress_fragment.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\compress_fragment_two_pass.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\dictionary_hash.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\encode.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\entropy_encode.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\histogram.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\literal_cost.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\memory.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\metablock.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\static_dict.c">
-      <Filter>Header Files\brotli</Filter>
-    </ClCompile>
-    <ClCompile Include="brotli\enc\utf8_util.c">
-      <Filter>Header Files\brotli</Filter>
+      <Filter>Header Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
